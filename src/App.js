@@ -1466,7 +1466,7 @@ export default function NotACult() {
   const [checkoutOpen, setCheckoutOpen] = useState(false);
   const [toast, setToast] = useState({ msg: "", show: false });
   const [scroll, setScroll] = useState(0);
-  const [quickView, setQuickView] = useState(null);
+  const [quickView, setQuickView] = useState(null); // eslint-disable-line no-unused-vars
 
   useEffect(() => {
     const onScroll = () => {
@@ -1513,12 +1513,12 @@ export default function NotACult() {
 
       {/* HEADER */}
       <header className="header">
-        <a className="logo" href="#">NOT A <span>CULT</span></a>
+        <button className="logo" onClick={() => window.scrollTo({top:0,behavior:'smooth'})} style={{background:'none',border:'none',cursor:'crosshair'}}>NOT A <span>CULT</span></button>
         <ul className="nav-links">
           <li><a href="#shop">Shop</a></li>
           <li><a href="#about">Manifesto</a></li>
-          <li><a href="#">Size Guide</a></li>
-          <li><a href="#">Contact</a></li>
+          <li><button style={{background:'none',border:'none',color:'var(--muted)',fontFamily:"'Space Mono',monospace",fontSize:11,letterSpacing:3,textTransform:'uppercase',cursor:'crosshair'}}>Size Guide</button></li>
+          <li><button style={{background:'none',border:'none',color:'var(--muted)',fontFamily:"'Space Mono',monospace",fontSize:11,letterSpacing:3,textTransform:'uppercase',cursor:'crosshair'}}>Contact</button></li>
         </ul>
         <button className="cart-btn" onClick={() => setCartOpen(true)}>
           BAG
@@ -1587,7 +1587,7 @@ export default function NotACult() {
 
       {/* MANIFESTO */}
       <section className="manifesto" id="about">
-        <div className="section-label" style={{marginBottom:24}}>// MANIFESTO</div>
+        <div className="section-label" style={{marginBottom:24}}>{"//"} MANIFESTO</div>
         <p className="manifesto-text">
           We didn't start a brand. We started a <em>signal</em>. For those who see through the noise.
           Every tee is printed by hand. Every run is limited. You don't find us — <em>you recognize us.</em>{" "}
